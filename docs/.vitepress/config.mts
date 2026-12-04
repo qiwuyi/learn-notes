@@ -15,6 +15,7 @@ export default defineConfig({
       { text: 'Pi Agent 专题', link: '/pi/' },
       { text: 'AI 基础', link: '/ai/' },
       { text: 'Agent 产品认知', link: '/agent/' },
+      { text: 'Agent 工程白皮书', link: '/agent-handbook/' },
       { text: '每天十分钟', link: '/growth/' },
       { text: '孙宇晨机器人观点', link: '/sun/' },
       { text: '工具速查', link: '/tools/git-cheatsheet' },
@@ -109,6 +110,23 @@ export default defineConfig({
             { text: '⑤ Agent 四大件拆解', link: '/agent/05-agent-four-pillars' },
             { text: '⑥ Agent 测评与可观测', link: '/agent/06-evaluation-observability' },
             { text: '⑦ 延伸阅读资源清单', link: '/agent/resources' },
+          ],
+        },
+      ],
+      // Agent 工程白皮书专题的侧边栏（阿里云开源 Handbook 精读笔记）
+      '/agent-handbook/': [
+        {
+          text: 'AI Agent Handbook · 精读笔记',
+          collapsed: false,
+          items: [
+            { text: '专题首页 · 阅读地图', link: '/agent-handbook/' },
+            { text: '① 前言与架构篇（第 01—02 章）', link: '/agent-handbook/architecture' },
+            { text: '② 构建篇（第 03—06 章）', link: '/agent-handbook/build' },
+            { text: '③ 运行篇（第 07—12 章）', link: '/agent-handbook/run' },
+            { text: '④ 治理篇（第 13—16 章）', link: '/agent-handbook/governance' },
+            { text: '⑤ 调优篇（第 17—24 章）', link: '/agent-handbook/optimization' },
+            { text: '⑥ 实践篇（第 25—29 章）', link: '/agent-handbook/cases' },
+            { text: '⑦ 总结与展望（第 30 章）', link: '/agent-handbook/outlook' },
           ],
         },
       ],
