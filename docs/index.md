@@ -30,7 +30,7 @@ features:
     link: /agent/
   - icon: 📘
     title: Agent 工程白皮书
-    details: 阿里云开源《AI Agent Handbook》精读笔记：架构、构建、运行、治理、调优的完整生命周期。
+    details: 阿里云开源《AI Agent Handbook》原文导航：7 篇 30 章一键直达官方原文。
     link: /agent-handbook/
   - icon: 🤖
     title: 孙宇晨机器人观点
@@ -56,7 +56,7 @@ features:
 | [Pi Agent Harness](/pi/) | AI 智能体工具包：统一 LLM API、agent 循环、编程 CLI（10 万星项目） | 🟢 8 篇已完成 |
 | [AI 基础](/ai/) | 基于微软 AI-For-Beginners：神经网络、Embedding、Transformer | 🟢 5 篇已完成 |
 | [Agent 产品认知](/agent/) | 产品二姐的 Agent 产品经理框架：生态分层、选型、Re-Act、评测 | 🟢 7 篇已完成 |
-| [Agent 工程白皮书](/agent-handbook/) | 阿里云《AI Agent Handbook》精读：架构、构建、运行、治理、调优、实践 | 🟢 7 篇已完成 |
+| [Agent 工程白皮书](/agent-handbook/) | 阿里云《AI Agent Handbook》原文导航：7 篇 30 章目录与直达链接 | 🔗 导航页 |
 | [孙宇晨机器人观点](/sun/) | 深度解读 + 联网调研汇总：五层逻辑链、四大赛道、证据强度分级 | 🟢 12 章已完成 |
 | ~~更多专题~~ | 待你后续添加 | ⬜ 敬请期待 |
 
